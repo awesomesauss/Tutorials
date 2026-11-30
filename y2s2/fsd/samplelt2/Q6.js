@@ -3,9 +3,9 @@ const colorSetB = [{ Lime: "(0,255,0)" }, { Aqua: "(0,255,255)" }, { Teal: "(0,1
 
 // create your function here
 function DisplayObjectData(obj){
-    for (let i = 0; i<obj.length; i++){
-        for(let [key,value] of Object.entries(obj[i])){
-            console.log(key + ":" + value)
+    for(let i =0; i<obj.length; i++){
+        for (let keys in obj[i]){
+            console.log(keys + ": " + obj[i][keys])
         }
     }
 }
