@@ -13,6 +13,7 @@ class _HomePageState extends State<HomePage> {
   final TextEditingController _seconddigit = TextEditingController();
 
   final List<String> numberwords = [
+    "blank",
     "zero",
     "one",
     "two",
@@ -39,8 +40,8 @@ class _HomePageState extends State<HomePage> {
       int tensdigit = subtotal ~/ 10;
       int onesdigit = subtotal % 10;
 
-      first = numberwords[tensdigit];
-      second = numberwords[onesdigit];
+      first = tensdigit==0 ? "blank" : numberwords[tensdigit+1];
+      second = onesdigit==0? "blank" : numberwords[onesdigit+1];
     });
   }
 
